@@ -19,10 +19,10 @@
     ],
     "data": [
         "security/group.xml",
+        "security/ir.access.csv",
         "views/res_config_settings.xml",
         "views/res_users.xml",
         "views/impersonate_log.xml",
-        "security/ir.access.csv",
     ],
     "assets": {
         "web.assets_backend": [
